@@ -1,175 +1,249 @@
-<link rel="stylesheet" href="style.css" />
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Yoshiki Okitsu Portfolio</title>
-  <link rel="stylesheet" href="styles.css"/>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <meta name="description" content="Selected graphic design and digital art works by Yoshiki Okitsu.">
+  <title>Yoshiki Okitsu — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1 data-en="Portfolio" data-ja="ポートフォリオ">Portfolio</h1>
-    <p data-en="Hello! My name is Yoshiki. I am a graphic designer and 2D artist. I have created graphic design work featuring the Olympics, professional athletes, actors, and more. Please take a look at my portfolio. -All of my work is created without the use of AI." data-ja="グラフィックデザイナー兼2Dアーティストの沖津慶来です。過去にはオリンピックやプロスポーツ選手、俳優などを用いたグラフィックデザインを作成してきました。ぜひポートフィリオをご覧ください。※私の全ての制作物は、一切AIを使用して制作しておりません。">
-      Hello! My name is Yoshiki. I am a graphic designer and 2D artist. I have created graphic design work featuring the Olympics, professional athletes, actors, and more. Please take a look at my portfolio.-All of my work is created without the use of AI.
-    </p>
-    <div class="lang-buttons">
-      <button onclick="setLanguage('en')">English</button>
-      <button onclick="setLanguage('ja')">日本語</button>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Yoshiki Okitsu home">YOSHIKI<br><span>OKITSU</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work" data-en="WORK" data-ja="作品">WORK</a>
+      <a href="#campaigns" data-en="PROJECTS" data-ja="プロジェクト">PROJECTS</a>
+      <a href="#about" data-en="ABOUT" data-ja="プロフィール">ABOUT</a>
+      <a href="#contact" data-en="CONTACT" data-ja="お問い合わせ">CONTACT</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-button" id="languageToggle" type="button" aria-label="Switch language">日本語 / EN</button>
+      <button class="menu-button" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
     </div>
-    <div class="contact-button-wrapper">
-  <a href="https://lit.link/y0shi98" target="_blank" rel="noopener noreferrer" class="contact-button">
-    お問い合わせ / Contact
-  </a>
-</div>
   </header>
 
-  <main class="grid-container">
-    <!-- Artworks -->
-    <div class="art-card">
-      <img src="https://imgur.com/qMOIdgp.jpg" alt="Laundry Day" onclick="openModal(this.src)" />
-      <h2 data-en="Laundry Day" data-ja="洗濯の日">Laundry Day</h2>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-kicker" data-en="GRAPHIC DESIGNER / 2D ARTIST" data-ja="グラフィックデザイナー / 2Dアーティスト">GRAPHIC DESIGNER / 2D ARTIST</div>
+      <h1 data-en="Visuals with<br>character and purpose." data-ja="個性と目的のある<br>ビジュアルを。">Visuals with<br>character and purpose.</h1>
+      <div class="hero-bottom">
+        <p data-en="A selection of graphic design, campaign visuals and digital art." data-ja="グラフィックデザイン、広告ビジュアル、デジタルアートの作品を掲載しています。">A selection of graphic design, campaign visuals and digital art.</p>
+        <a class="text-link" href="#work"><span data-en="EXPLORE SELECTED WORK" data-ja="作品を見る">EXPLORE SELECTED WORK</span> <span aria-hidden="true">↘</span></a>
+      </div>
       
-    </div>
-    
-    <div class="art-card">
-      <img src="https://imgur.com/DQxtBPY.jpg" alt="Artist in Desert" onclick="openModal(this.src)" />
-      <h2 data-en="Artist in Desert" data-ja="砂漠の音楽家">Artist in Desert</h2>
-      
-    </div>
-    <div class="art-card">
-      <img src="https://imgur.com/XuL778H.jpg" alt="Dinner" onclick="openModal(this.src)" />
-      <h2 data-en="Dinner" data-ja="夜ごはん">Dinner</h2>
-      
-   </div>
-    <!-- 他の画像も同様に続けてください... -->
+    </section>
+
+<section class="work-section section-wrap gallery-section" id="work">
+  <div class="section-heading">
+    <h2 data-en="Graphic design" data-ja="グラフィックデザイン">Graphic design</h2>
+    <p class="section-note" data-en="Print and digital advertising." data-ja="印刷物やデジタル広告のデザイン。">Print and digital advertising.</p>
+  </div>
+  <div class="project-list">
+<article class="project-row">
+  <div class="project-intro">
+    <h3 data-en="Summer fair flyer" data-ja="夏のフェア チラシデザイン">Summer fair flyer</h3>
+    <p data-en="I designed a flyer for a furniture store's summer fair, using a blue palette and carefully considered layouts to convey the features of each product clearly." data-ja="家具店の夏のフェアに向けたチラシをデザイン。全体を青系の配色でまとめ、商品の特性がわかりやすく伝わるよう表現を工夫しました。">I designed a flyer for a furniture store's summer fair, using a blue palette and carefully considered layouts to convey the features of each product clearly.</p>
+  </div>
+  <div class="project-gallery single-project-image flyer-gallery">
+    <button type="button" class="project-thumb zoom-image" data-title-en="Summer fair flyer — 1" data-title-ja="夏のフェア チラシデザイン — 1" aria-label="View Summer fair flyer — 1"><img src="https://i.imgur.com/DDu3Jxe.jpg" alt="Summer fair flyer — 1" loading="lazy" decoding="async"></button>
+  </div>
+</article>
+<article class="project-row">
+  <div class="project-intro">
+    <h3 data-en="Banner ad design" data-ja="SNS広告画像デザイン">Banner ad design</h3>
+    <p data-en="Designed digital advertisements for furniture products, intended for LINE and Instagram." data-ja="LINEやInstagramで使用する家具商品の広告用画像をデザインしました。">Designed digital advertisements for furniture products, intended for LINE and Instagram.</p>
+  </div>
+  <div class="project-gallery">
+    <button type="button" class="project-thumb zoom-image" data-title-en="Banner ad design — 1" data-title-ja="SNS広告画像デザイン — 1" aria-label="View Banner ad design — 1"><img src="https://i.imgur.com/FI3GFgq.jpg" alt="Banner ad design — 1" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Banner ad design — 2" data-title-ja="SNS広告画像デザイン — 2" aria-label="View Banner ad design — 2"><img src="https://i.imgur.com/7hGfYRW.jpg" alt="Banner ad design — 2" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Banner ad design — 3" data-title-ja="SNS広告画像デザイン — 3" aria-label="View Banner ad design — 3"><img src="https://i.imgur.com/L0zS9ty.jpg" alt="Banner ad design — 3" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Banner ad design — 4" data-title-ja="SNS広告画像デザイン — 4" aria-label="View Banner ad design — 4"><img src="https://i.imgur.com/n9k0UNQ.jpg" alt="Banner ad design — 4" loading="lazy" decoding="async"></button>
+  </div>
+</article>
+</div>
+</section>
+
+<section class="projects-section section-wrap gallery-section" id="campaigns">
+  <div class="section-heading">
+    <h2 data-en="Campaigns &amp; key visuals" data-ja="広告・キービジュアル">Campaigns &amp; key visuals</h2>
+    <p class="section-note" data-en="Campaign artwork, promotional visuals and key art." data-ja="キャンペーン、販促ビジュアル、キービジュアル。">Campaign artwork, promotional visuals and key art.</p>
+  </div>
+  <div class="project-list">
+<article class="project-row">
+  <div class="project-intro">
+    <h3 data-en="Creative work featuring Ayumu Hirano" data-ja="平野歩夢選手のクリエイティブ">Creative work featuring Ayumu Hirano</h3>
+    <p data-en="Created a range of visuals featuring snowboarder Ayumu Hirano, including key visuals and advertising displayed at Shibuya Station." data-ja="スノーボード選手の平野歩夢さんを起用したクリエイティブ。キービジュアルや渋谷駅に掲載された広告など、さまざまな制作物を担当しました。">Created a range of visuals featuring snowboarder Ayumu Hirano, including key visuals and advertising displayed at Shibuya Station.</p>
+  </div>
+  <div class="project-gallery">
+    <button type="button" class="project-thumb zoom-image" data-title-en="Creative work featuring Ayumu Hirano — 1" data-title-ja="平野歩夢選手のクリエイティブ — 1" aria-label="View Creative work featuring Ayumu Hirano — 1"><img src="https://i.imgur.com/xXjNqr1.jpeg" alt="Creative work featuring Ayumu Hirano — 1" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Creative work featuring Ayumu Hirano — 2" data-title-ja="平野歩夢選手のクリエイティブ — 2" aria-label="View Creative work featuring Ayumu Hirano — 2"><img src="https://i.imgur.com/g89HjzH.jpeg" alt="Creative work featuring Ayumu Hirano — 2" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Creative work featuring Ayumu Hirano — 3" data-title-ja="平野歩夢選手のクリエイティブ — 3" aria-label="View Creative work featuring Ayumu Hirano — 3"><img src="https://i.imgur.com/Gl3AIZI.jpeg" alt="Creative work featuring Ayumu Hirano — 3" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Creative work featuring Ayumu Hirano — 4" data-title-ja="平野歩夢選手のクリエイティブ — 4" aria-label="View Creative work featuring Ayumu Hirano — 4"><img src="https://i.imgur.com/QxrJl9I.jpeg" alt="Creative work featuring Ayumu Hirano — 4" loading="lazy" decoding="async"></button>
+  </div>
+</article>
+<article class="project-row">
+  <div class="project-intro">
+    <h3 data-en="Olympic pop-up event — key visual" data-ja="オリンピック ポップアップイベント メインビジュアル">Olympic pop-up event — key visual</h3>
+    <p data-en="Created the key visual for a Winter Olympics event held in Tokyo, incorporating my own illustrations into the design." data-ja="都内で開催された冬季オリンピック関連イベントのメインビジュアルを制作。自身で描いたイラストをデザインに取り入れました。">Created the key visual for a Winter Olympics event held in Tokyo, incorporating my own illustrations into the design.</p>
+  </div>
+  <div class="project-gallery">
+    <button type="button" class="project-thumb zoom-image" data-title-en="Olympic pop-up event — key visual — 1" data-title-ja="オリンピック ポップアップイベント メインビジュアル — 1" aria-label="View Olympic pop-up event — key visual — 1"><img src="https://i.imgur.com/UH46tOd.jpeg" alt="Olympic pop-up event — key visual — 1" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Olympic pop-up event — key visual — 2" data-title-ja="オリンピック ポップアップイベント メインビジュアル — 2" aria-label="View Olympic pop-up event — key visual — 2"><img src="https://i.imgur.com/rcN9d3F.jpeg" alt="Olympic pop-up event — key visual — 2" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Olympic pop-up event — key visual — 3" data-title-ja="オリンピック ポップアップイベント メインビジュアル — 3" aria-label="View Olympic pop-up event — key visual — 3"><img src="https://i.imgur.com/LzJj0uD.jpeg" alt="Olympic pop-up event — key visual — 3" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Olympic pop-up event — key visual — 4" data-title-ja="オリンピック ポップアップイベント メインビジュアル — 4" aria-label="View Olympic pop-up event — key visual — 4"><img src="https://i.imgur.com/FnVH7Rd.jpeg" alt="Olympic pop-up event — key visual — 4" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Olympic pop-up event — key visual — 5" data-title-ja="オリンピック ポップアップイベント メインビジュアル — 5" aria-label="View Olympic pop-up event — key visual — 5"><img src="https://i.imgur.com/guUoqhD.jpeg" alt="Olympic pop-up event — key visual — 5" loading="lazy" decoding="async"></button>
+  </div>
+</article>
+<article class="project-row">
+  <div class="project-intro">
+    <h3 data-en="Key visuals for new products" data-ja="新製品のキービジュアル">Key visuals for new products</h3>
+    <p data-en="Created key visuals for new TV products, used in catalogs, in-store displays and station advertising." data-ja="テレビの新製品のキービジュアルを制作。カタログや店舗装飾、駅広告などに展開しました。">Created key visuals for new TV products, used in catalogs, in-store displays and station advertising.</p>
+  </div>
+  <div class="project-gallery">
+    <button type="button" class="project-thumb zoom-image" data-title-en="Key visuals for new products — 1" data-title-ja="新製品のキービジュアル — 1" aria-label="View Key visuals for new products — 1"><img src="https://i.imgur.com/zb6YVJw.jpeg" alt="Key visuals for new products — 1" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Key visuals for new products — 2" data-title-ja="新製品のキービジュアル — 2" aria-label="View Key visuals for new products — 2"><img src="https://i.imgur.com/B0CKL2o.jpeg" alt="Key visuals for new products — 2" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Key visuals for new products — 3" data-title-ja="新製品のキービジュアル — 3" aria-label="View Key visuals for new products — 3"><img src="https://i.imgur.com/8PEKhrT.jpeg" alt="Key visuals for new products — 3" loading="lazy" decoding="async"></button>
+    <button type="button" class="project-thumb zoom-image" data-title-en="Key visuals for new products — 4" data-title-ja="新製品のキービジュアル — 4" aria-label="View Key visuals for new products — 4"><img src="https://i.imgur.com/mBMEfY7.jpeg" alt="Key visuals for new products — 4" loading="lazy" decoding="async"></button>
+  </div>
+</article>
+</div>
+</section>
+
+<section class="work-section section-wrap gallery-section" id="digital-art">
+  <div class="section-heading">
+    <h2 data-en="Digital art" data-ja="デジタルアート">Digital art</h2>
+    <p class="section-note" data-en="Personal artwork and visual studies." data-ja="個人制作のアート作品。">Personal artwork and visual studies.</p>
+  </div>
+  <div class="work-grid"><figure class="work-card">
+  <button type="button" class="work-image zoom-image" data-title-en="Artist in Desert" data-title-ja="砂漠の音楽家" aria-label="View Artist in Desert"><img src="https://i.imgur.com/DQxtBPY.jpg" alt="Artist in Desert" loading="lazy" decoding="async"></button>
+  <figcaption class="work-meta"><h3 data-en="Artist in Desert" data-ja="砂漠の音楽家">Artist in Desert</h3></figcaption>
+</figure><figure class="work-card">
+  <button type="button" class="work-image zoom-image" data-title-en="Dinner" data-title-ja="夜ごはん" aria-label="View Dinner"><img src="https://i.imgur.com/XuL778H.jpg" alt="Dinner" loading="lazy" decoding="async"></button>
+  <figcaption class="work-meta"><h3 data-en="Dinner" data-ja="夜ごはん">Dinner</h3></figcaption>
+</figure></div>
+</section>
+
+<section class="projects-section section-wrap gallery-section" id="illustration">
+  <div class="section-heading">
+    <h2 data-en="Illustration" data-ja="イラストレーション">Illustration</h2>
+    <p class="section-note" data-en="Illustrated everyday moments." data-ja="日常のひとときを描いたイラスト。">Illustrated everyday moments.</p>
+  </div>
+  <div class="work-grid illustration-grid"><figure class="work-card">
+  <button type="button" class="work-image zoom-image" data-title-en="Laundry Day" data-title-ja="洗濯の日" aria-label="View Laundry Day"><img src="https://i.imgur.com/qMOIdgp.jpg" alt="Laundry Day" loading="lazy" decoding="async"></button>
+  <figcaption class="work-meta"><h3 data-en="Laundry Day" data-ja="洗濯の日">Laundry Day</h3></figcaption>
+</figure></div>
+</section>
+
+<section class="work-section section-wrap gallery-section" id="other-work">
+  <div class="section-heading">
+    <h2 data-en="Localization" data-ja="ローカライズ">Localization</h2>
+    <p class="section-note" data-en="Localization and translation for the Japanese market." data-ja="日本市場に向けた翻訳・ローカライズ作業。">Localization and translation for the Japanese market.</p>
+  </div>
+  <div class="video-grid"><div class="video-embed"><blockquote class="twitter-tweet" data-media-max-width="560"><p lang="ja" dir="ltr">／<br>偉大さは、<br>表彰台の上に立つことだけじゃない。<br>挑戦するすべての瞬間にある。<br>＼<br><br>🎿 ミラノオリンピック開幕まで<br>🗓️ あと10日<br><br>Team TCL とともに。<br><br>讃えるのは、<br>私たち一人ひとりの可能性だ✨ <a href="https://t.co/KFC8NYFkSx">pic.twitter.com/KFC8NYFkSx</a></p>&mdash; TCL Japan公式 (@TCL_Japan) <a href="https://twitter.com/TCL_Japan/status/2016103874537611586?ref_src=twsrc%5Etfw">January 27, 2026</a></blockquote></div>
+<div class="video-embed"><blockquote class="twitter-tweet" data-media-max-width="560"><p lang="ja" dir="ltr">／<br>今。歓声が響くミラノの空へ <br>＼<br><br>挑戦の先にあるのは<br>静かに積み重ねてきた意志。 <br>テクノロジーが映すのは<br>勝敗ではなく、その想い。 <br><br>▼ミラノオリンピック2026｜TCL現地映像 <a href="https://t.co/k4M2VbvPje">pic.twitter.com/k4M2VbvPje</a></p>&mdash; TCL Japan公式 (@TCL_Japan) <a href="https://twitter.com/TCL_Japan/status/2024908757139161481?ref_src=twsrc%5Etfw">February 20, 2026</a></blockquote></div>
+<div class="video-embed"><blockquote class="twitter-tweet" data-media-max-width="560"><p lang="ja" dir="ltr">INSPIRE GREATNESS<br>挑戦し続ける人へ。<br><br>挑戦するその姿が<br>誰かの一歩を後押しする。<br><br>TCLのオリンピックデー <br>スペシャルムービーに<br>ZENさん（<a href="https://x.com/zen_pk_official?ref_src=twsrc%5Etfw">@zen_pk_official</a>）が<br>アジア代表として出演。<br><br>世界各地のクリエイターとともに、<br>挑み続ける人々の姿を表現しています。<br><br>▼スペシャルムービーはこちら <a href="https://t.co/I6PL5hxf3E">pic.twitter.com/I6PL5hxf3E</a></p>&mdash; TCL Japan公式 (@TCL_Japan) <a href="https://x.com/TCL_Japan/status/2072621508661588157?ref_src=twsrc%5Etfw">July 2, 2026</a></blockquote></div></div>
+</section>
+
+<section class="video-section section-wrap gallery-section" id="motion">
+  <div class="section-heading">
+    <h2 data-en="Motion &amp; video" data-ja="動画・モーション">Motion &amp; video</h2>
+    <p class="section-note" data-en="Campaign video featuring Ayumu Hirano." data-ja="平野歩夢選手を起用したキャンペーン映像。">Campaign video featuring Ayumu Hirano.</p>
+  </div>
+  <div class="video-grid single-video"><div class="video-embed"><blockquote class="twitter-tweet" data-media-max-width="560"><p lang="ja" dir="ltr"><a href="https://twitter.com/hashtag/TCL%E3%82%A8%E3%83%BC%E3%83%87%E3%83%AB%E3%83%AF%E3%82%A4%E3%82%B9%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw">#TCLエーデルワイス・ランド</a> は<br>挑戦するすべての人に捧げる物語の場。<br><br>限界に挑み続けてきたその背中は<br>どんな極限の瞬間でも<br>突き通してきた自分の信念を物語っている<br><br>それこそが<br>平野歩夢選手(<a href="https://twitter.com/AyumuB?ref_src=twsrc%5Etfw">@AyumuB</a>) の強さ。<a href="https://twitter.com/hashtag/TCLx%E5%B9%B3%E9%87%8E%E6%AD%A9%E5%A4%A2?src=hash&amp;ref_src=twsrc%5Etfw">#TCLx平野歩夢</a> <a href="https://t.co/odUF3VR2IB">pic.twitter.com/odUF3VR2IB</a></p>&mdash; TCL Japan公式 (@TCL_Japan) <a href="https://twitter.com/TCL_Japan/status/2027258239520575692?ref_src=twsrc%5Etfw">February 27, 2026</a></blockquote></div></div>
+</section>
+
+    <section class="about-section section-wrap" id="about">
+      <p class="eyebrow" data-en="ABOUT" data-ja="プロフィール">ABOUT</p>
+      <div class="about-content">
+        <h2 data-en="Designing visuals<br>that connect ideas<br>and people." data-ja="アイデアと人をつなぐ<br>ビジュアルを<br>デザインする。">Designing visuals<br>that connect ideas<br>and people.</h2>
+        <div class="about-copy">
+          <p data-en="I'm Yoshiki Okitsu, a graphic designer and 2D artist based in Japan. My work spans graphic design, campaign visuals and digital art, including projects featuring the Olympics, professional athletes and actors. I enjoy exploring different visual approaches to communicate an idea clearly and memorably." data-ja="Yoshiki Okitsu。日本を拠点に活動するグラフィックデザイナー／2Dアーティストです。グラフィックデザイン、広告ビジュアル、デジタルアートなどを制作しており、オリンピックやプロスポーツ選手、俳優を起用したクリエイティブも手がけてきました。アイデアを明確に、印象的に伝えるためのさまざまなビジュアル表現を探求しています。">I'm Yoshiki Okitsu, a graphic designer and 2D artist based in Japan. My work spans graphic design, campaign visuals and digital art, including projects featuring the Olympics, professional athletes and actors. I enjoy exploring different visual approaches to communicate an idea clearly and memorably.</p>
+          <p class="about-note" data-en="All works displayed in this portfolio are created without AI." data-ja="本ポートフォリオに掲載している作品は、すべてAIを使用せずに制作しています。">All works displayed in this portfolio are created without AI.</p>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <p class="eyebrow" data-en="CONTACT" data-ja="お問い合わせ">CONTACT</p>
+      <div class="contact-inner">
+        <h2 data-en="Have a project<br>in mind?" data-ja="一緒に何か<br>つくりませんか？">Have a project<br>in mind?</h2>
+        <p data-en="For work inquiries and collaborations, feel free to get in touch." data-ja="お仕事のご依頼やコラボレーションについて、お気軽にお問い合わせください。">For work inquiries and collaborations, feel free to get in touch.</p>
+        <!-- Replace the URL below if you want to use a different contact page. -->
+        <a class="contact-button" href="https://lit.link/y0shi98" target="_blank" rel="noopener noreferrer"><span data-en="CONTACT / LINKS" data-ja="お問い合わせ・リンク">CONTACT / LINKS</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
   </main>
 
-
-  <section class="special-section">
-    <h2 data-en="Creative works featuring snowboarder Ayumu Hirano" data-ja="平野歩夢選手のクリエイティブ">Creative work featuring snowboarder Ayumu Hirano</h2>
-    <p data-en="I created various kinds of creative work featuring snowboarder Ayumu Hirano, including key visuals and advertisements displayed at Shibuya Station." 
-       data-ja="スノーボードプレイヤーの平野歩夢さんを活用したクリエイティブ。キービジュアルや渋谷駅に掲載する広告など、さまざまな種類を作成しました。">
-       I created various kinds of creative work featuring snowboarder Ayumu Hirano, including key visuals and advertisements displayed at Shibuya Station.
-    </p>
-    <div class="ayumuhirano">
-      <img src="https://i.imgur.com/xXjNqr1.jpeg" alt="William Morris Main Visual" onclick="openModal(this.src)" />
-      <img src="https://i.imgur.com/g89HjzH.jpeg" alt="Visual 1" onclick="openModal(this.src)" />
-      <img src="https://i.imgur.com/Gl3AIZI.jpeg" alt="Visual 2" onclick="openModal(this.src)" />
-      <img src="https://i.imgur.com/QxrJl9I.jpeg" alt="Visual 3" onclick="openModal(this.src)" />
-     <blockquote class="twitter-tweet" data-media-max-width="560"><p lang="ja" dir="ltr"><a href="https://twitter.com/hashtag/TCL%E3%82%A8%E3%83%BC%E3%83%87%E3%83%AB%E3%83%AF%E3%82%A4%E3%82%B9%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%89?src=hash&amp;ref_src=twsrc%5Etfw">#TCLエーデルワイス・ランド</a> は<br>挑戦するすべての人に捧げる物語の場。<br><br>限界に挑み続けてきたその背中は<br>どんな極限の瞬間でも<br>突き通してきた自分の信念を物語っている<br><br>それこそが<br>平野歩夢選手(<a href="https://twitter.com/AyumuB?ref_src=twsrc%5Etfw">@AyumuB</a>) の強さ。<a href="https://twitter.com/hashtag/TCLx%E5%B9%B3%E9%87%8E%E6%AD%A9%E5%A4%A2?src=hash&amp;ref_src=twsrc%5Etfw">#TCLx平野歩夢</a> <a href="https://t.co/odUF3VR2IB">pic.twitter.com/odUF3VR2IB</a></p>&mdash; TCL Japan公式 (@TCL_Japan) <a href="https://twitter.com/TCL_Japan/status/2027258239520575692?ref_src=twsrc%5Etfw">February 27, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-    </div>
-  </section>
-
-<section class="special-section">
-    <h2 data-en="Key Visual for the New Produts" data-ja="オリンピックポップアップイベント-メインビジュアル作成">Main Visual for Olympic POP-UP event</h2>
-    <p data-en="I created the key visual for a Winter Olympics event held in Tokyo. I incorporated my own illustrations into the overall design." 
-       data-ja="都内で行われた冬季オリンピックのイベントのメインビジュアルを作成しました。自身で描いたイラストをデザインに落とし込みました。">
-       I created the key visual for a Winter Olympics event held in Tokyo. I incorporated my own illustrations into the overall design.
-    <div class="art-card2">
-      <img src="https://i.imgur.com/UH46tOd.jpeg" alt="TV Keyvisual" onclick="openModal(this.src)" />
-    <img src="https://i.imgur.com/rcN9d3F.jpeg" alt="TV Keyvisual" onclick="openModal(this.src)" />
-    <img src="https://i.imgur.com/LzJj0uD.jpeg" alt="TV Keyvisual" onclick="openModal(this.src)" />
-    </div>
-    <div class="ayumuhirano">
-      <img src="https://i.imgur.com/FnVH7Rd.jpeg" alt="TV Keyvisual" onclick="openModal(this.src)" />
-    <img src="https://i.imgur.com/guUoqhD.jpeg" alt="TV Keyvisual" onclick="openModal(this.src)" />
-    </div>
-  </section>
-
-
-
-  <section class="special-section">
-    <h2 data-en="Localization" data-ja="ローカライズ">Localization</h2>
-    <p data-en="Localize for Japanease market." 
-       data-ja="日本市場向けに翻訳を含めたローカライズ作業。">
-       Localize for Japanease market.
-    </p>
-    <div class="ayumuhirano">
-      <blockquote class="twitter-tweet" data-media-max-width="560"><p lang="ja" dir="ltr">／<br>偉大さは、<br>表彰台の上に立つことだけじゃない。<br>挑戦するすべての瞬間にある。<br>＼<br><br>🎿 ミラノオリンピック開幕まで<br>🗓️ あと10日<br><br>Team TCL とともに。<br><br>讃えるのは、<br>私たち一人ひとりの可能性だ✨ <a href="https://t.co/KFC8NYFkSx">pic.twitter.com/KFC8NYFkSx</a></p>&mdash; TCL Japan公式 (@TCL_Japan) <a href="https://twitter.com/TCL_Japan/status/2016103874537611586?ref_src=twsrc%5Etfw">January 27, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-<blockquote class="twitter-tweet" data-media-max-width="560"><p lang="ja" dir="ltr">／<br>今。歓声が響くミラノの空へ <br>＼<br><br>挑戦の先にあるのは<br>静かに積み重ねてきた意志。 <br>テクノロジーが映すのは<br>勝敗ではなく、その想い。 <br><br>▼ミラノオリンピック2026｜TCL現地映像 <a href="https://t.co/k4M2VbvPje">pic.twitter.com/k4M2VbvPje</a></p>&mdash; TCL Japan公式 (@TCL_Japan) <a href="https://twitter.com/TCL_Japan/status/2024908757139161481?ref_src=twsrc%5Etfw">February 20, 2026</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-<blockquote class="twitter-tweet" data-media-max-width="560"><p lang="ja" dir="ltr">INSPIRE GREATNESS<br>挑戦し続ける人へ。<br><br>挑戦するその姿が<br>誰かの一歩を後押しする。<br><br>TCLのオリンピックデー <br>スペシャルムービーに<br>ZENさん（<a href="https://x.com/zen_pk_official?ref_src=twsrc%5Etfw">@zen_pk_official</a>）が<br>アジア代表として出演。<br><br>世界各地のクリエイターとともに、<br>挑み続ける人々の姿を表現しています。<br><br>▼スペシャルムービーはこちら <a href="https://t.co/I6PL5hxf3E">pic.twitter.com/I6PL5hxf3E</a></p>&mdash; TCL Japan公式 (@TCL_Japan) <a href="https://x.com/TCL_Japan/status/2072621508661588157?ref_src=twsrc%5Etfw">July 2, 2026</a></blockquote> <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
-
-    </div>
-
- <section class="special-section">
-    <h2 data-en="Key Visual for the New Produts" data-ja="新製品のキービジュアル作成">Key Visual for the New Produts</h2>
-    <p data-en="I created a Key Visual of the new TV products and This KeyVisual is the face of new TV products." 
-       data-ja="テレビの新商品のキービジュアルを作成。このビジュアルが新商品の顔となり、カタログや店舗装飾、駅の広告などで掲載した。">
-       I created a Key Visual of the new TV products and This KeyVisual is the face of new TV products.
-    </p>
-    <div class="art-card2">
-      <img src="https://i.imgur.com/zb6YVJw.jpeg" alt="TV Keyvisual" onclick="openModal(this.src)" />
-    <img src="https://i.imgur.com/B0CKL2o.jpeg" alt="TV Keyvisual" onclick="openModal(this.src)" />
-    </div>
-    <div class="ayumuhirano">
-      <img src="https://i.imgur.com/8PEKhrT.jpeg" alt="TV Keyvisual" onclick="openModal(this.src)" />
-    <img src="https://i.imgur.com/mBMEfY7.jpeg" alt="TV Keyvisual" onclick="openModal(this.src)" />
-    </div>
-  </section>
-
-  </section>
-<section class="special-section">
-  <h2 data-en="Flyer Design" data-ja="チラシデザイン">Flyer Design
-  </h2>
-  <p data-en=" I designed a flyer for a furniture store. Since it was for a summer fair, I used a blue tone throughout.
-    I paid attention to the visual expression to clearly communicate the features of the products." 
-       data-ja=" 家具屋のチラシをデザインしました。夏に行ったフェアの内容なので、全体的に青い色合いにしました。
-    商品の特性をわかりやすくするために表現方法にも気を配りました。">
-        I designed a flyer for a furniture store. Since it was for a summer fair, I used a blue tone throughout.
-    I paid attention to the visual expression to clearly communicate the features of the products.
-    </p>
-  <div class="card">
-    
-    <div class="image-wrapper">
-  <img src="https://i.imgur.com/DDu3Jxe.jpg" alt="Flyer Design" class="responsive-img" onclick="openModal(this.src)"/>
-</div>
-
-  </div>
-</section>
-<section class="special-section">
-    <h2 data-en="Banner Ad Design" data-ja="SNS広告画像デザイン">Banner Ad Design</h2>
-    <p data-en="I designed a banner ads for furniture products." 
-       data-ja="LINEやInstagramにて使用する広告用画像のデザイン。">
-       I designed a banner ads for furniture products.
-    </p>
-    <div class="ayumuhirano">
-      <img src="https://imgur.com/FI3GFgq.jpg" alt="Banner Ad Design1" onclick="openModal(this.src)" />
-      <img src="https://imgur.com/7hGfYRW.jpg" alt="Banner Ad Design2" onclick="openModal(this.src)" />
-      <img src="https://imgur.com/L0zS9ty.jpg" alt="Banner Ad Design3" onclick="openModal(this.src)" />
-      <img src="https://imgur.com/n9k0UNQ.jpg" alt="Banner Ad Design4" onclick="openModal(this.src)" />
-    </div>
-  </section>
-  
-  <footer>
-    © 2025 Yoshiki Okitsu
+  <footer class="site-footer">
+    <a class="footer-name" href="#top">YOSHIKI OKITSU</a>
+    <span data-en="GRAPHIC DESIGNER / 2D ARTIST" data-ja="グラフィックデザイナー / 2Dアーティスト">GRAPHIC DESIGNER / 2D ARTIST</span>
+    <a href="#top" class="back-top" data-en="BACK TO TOP ↑" data-ja="ページ上部へ ↑">BACK TO TOP ↑</a>
+    <span class="copyright">© 2026</span>
   </footer>
 
-  <!-- Modal for image preview -->
-  <div id="modal" class="modal" onclick="closeModal()">
-    <img id="modal-img" alt="Expanded Art" />
-  </div>
+  <!-- Artwork preview / 画像拡大表示 -->
+  <dialog id="lightbox" class="art-lightbox" aria-label="Artwork preview">
+    <button class="lightbox-dismiss" type="button" aria-label="Close">×</button>
+    <img id="previewImage" alt="">
+    <p id="previewCaption"></p>
+    <a id="previewLink" target="_blank" rel="noopener noreferrer" data-en="Open original image ↗" data-ja="元画像を開く ↗">Open original image ↗</a>
+  </dialog>
 
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   <script>
-    function setLanguage(lang) {
-      document.querySelectorAll("[data-en]").forEach(el => {
-        el.textContent = el.dataset[lang];
+    // Language toggle: all elements with data-en / data-ja switch automatically.
+    const languageToggle = document.getElementById('languageToggle');
+    let currentLanguage = 'en';
+
+    function setLanguage(language) {
+      currentLanguage = language;
+      document.documentElement.lang = language;
+      document.querySelectorAll('[data-en][data-ja]').forEach((element) => {
+        element.innerHTML = element.dataset[language];
+      });
+      languageToggle.textContent = language === 'en' ? '日本語 / EN' : 'EN / 日本語';
+      document.querySelectorAll('.zoom-image').forEach(button => {
+        const title = button.dataset[language === 'ja' ? 'titleJa' : 'titleEn'];
+        button.querySelector('img').alt = title;
+        button.setAttribute('aria-label', language === 'ja' ? title + 'を拡大' : 'View ' + title);
       });
     }
+    languageToggle.addEventListener('click', () => {
+      setLanguage(currentLanguage === 'en' ? 'ja' : 'en');
+    });
 
-    function openModal(src) {
-      const modal = document.getElementById("modal");
-      const modalImg = document.getElementById("modal-img");
-      modalImg.src = src;
-      modal.style.display = "flex";
-    }
+    // Mobile navigation toggle.
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.querySelector('.main-nav');
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('nav-open');
+      menuToggle.setAttribute('aria-expanded', nav.classList.contains('nav-open'));
+    });
+    nav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => { nav.classList.remove('nav-open'); menuToggle.setAttribute('aria-expanded', 'false'); });
+    });
 
-    function closeModal() {
-      document.getElementById("modal").style.display = "none";
-    }
+    // Image preview: preserve the complete image and its original source.
+    const lightbox = document.getElementById('lightbox');
+    const previewImage = document.getElementById('previewImage');
+    const previewCaption = document.getElementById('previewCaption');
+    const previewLink = document.getElementById('previewLink');
+    document.querySelectorAll('.zoom-image').forEach(button => {
+      button.addEventListener('click', () => {
+        const img = button.querySelector('img');
+        previewImage.src = img.currentSrc || img.src;
+        previewImage.alt = img.alt;
+        previewCaption.textContent = img.alt;
+        previewLink.href = previewImage.src;
+        document.body.classList.add('lightbox-open');
+        lightbox.showModal();
+      });
+    });
+    document.querySelector('.lightbox-dismiss').addEventListener('click', () => lightbox.close());
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) lightbox.close(); });
+    lightbox.addEventListener('close', () => { document.body.classList.remove('lightbox-open'); previewImage.removeAttribute('src'); });
+    setLanguage('en');
   </script>
 </body>
 </html>
